@@ -1,0 +1,57 @@
+header{
+    height: 120px;
+    text-align: center;
+}
+
+
+
+
+.tabelas{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    
+    
+}
+
+div{
+    background-color: white;
+    border: 3px solid;
+    width: 500px;
+    height: 200px;
+    text-align: center;
+    border-radius: 9px;
+    cursor: pointer;
+    box-shadow: 2px 2px 8px rgba(0,0,0,0.1);
+    transition: transform 0.2s;
+    margin-top: 8px;
+    padding: 8px;
+    background-color: rgba(178, 178, 178, 0.356);
+    
+}
+
+
+
+body{
+    background-image: url(IMAGEM/wallpaper.jpg);
+    background-size: cover;
+    
+}
+
+.subtitulo {
+    margin-top: 5%;
+    margin-bottom: 5%;
+    margin-left: 40%;
+    width: 20%
+}
+
+.lista{
+    text-align: left;
+}
+
+.imagemtitulo{
+    width: 50%;
+    margin-top: 30px;
+    margin-left: 20px;
+}
